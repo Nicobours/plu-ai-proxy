@@ -2,7 +2,6 @@
 // Minimal Express endpoint for /ai/extract
 import express from "express";
 import fetch from "node-fetch";
-import * as cheerio from "cheerio"; // in case you point to HTML pages
 import { readFile } from "fs/promises";
 
 const app = express();
